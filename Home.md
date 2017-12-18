@@ -1,0 +1,47 @@
+在 cube-template 中特殊的配置项。
+
+- Use post-compile?
+
+  后编译，详细文档 https://didi.github.io/cube-ui/#/zh-CN/docs/post-compile
+
+- Import type
+
+  引入类型，可以是：
+
+  - 按需引入（推荐）：https://didi.github.io/cube-ui/#/zh-CN/docs/quick-start#cube-按需引入-anchor
+  - 全部引入：https://didi.github.io/cube-ui/#/zh-CN/docs/quick-start#cube-全部引入-anchor
+
+- Custom theme?
+
+  自定义主题，使用后编译的情况下可用；会在 `src/` 目录下创建一个 `theme.styl` 的文件，定义各种变量，参考 https://didi.github.io/cube-ui/#/zh-CN/docs/theme
+
+- Use rem layout?
+
+  rem 布局，使用后编译的情况下可用；使用 [postcss-px2rem](https://github.com/songsiqi/px2rem-postcss) 插件完成 px 到 rem 的转换
+
+- Use amfe-flexible?
+
+  当使用 rem 布局的时候，可以选择使用 [lib-flexible 2.x](https://github.com/amfe/lib-flexible) 来动态计算更新 rem 的值；当然也可以使用你自定义的 rem 计算方式，但是一定不能动态去需改 viewport，viewport width 只支持为 device-width 的情况
+
+All cube-template special options.
+
+- Use post-compile?
+
+  About post-compile https://didi.github.io/cube-ui/#/en-US/docs/post-compile
+
+- Import type
+
+  Partly: https://didi.github.io/cube-ui/#/en-US/docs/quick-start#cube-Importondemand-anchor
+  Fully: https://didi.github.io/cube-ui/#/en-US/docs/quick-start#cube-Fullyimport-anchor
+
+- Custom theme?
+
+  https://didi.github.io/cube-ui/#/en-US/docs/theme
+
+- Use rem layout?
+
+  Use rem to layout Page
+
+- Use amfe-flexible?
+
+  Use https://github.com/amfe/lib-flexible to set `rem` value
