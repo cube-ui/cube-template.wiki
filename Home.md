@@ -17,7 +17,7 @@
 
 - Use rem layout?
 
-  rem 布局，使用后编译的情况下可用；使用 [postcss-px2rem](https://github.com/songsiqi/px2rem-postcss) 插件完成 px 到 rem 的转换
+  rem 布局，使用后编译的情况下可用；使用 [postcss-px2rem](https://github.com/songsiqi/px2rem-postcss) 插件完成 px 到 rem 的转换，如果要修改基准值，修改 `.postcssrc.js` 文件中的 "remUnit" 的值即可。
 
 - Use amfe-flexible?
 
@@ -40,7 +40,7 @@ All cube-template special options.
 
 - Use rem layout?
 
-  Use rem to layout Page
+  Use rem to layout Page, if you want to change the basic rem unit value, then just modify the `remUnit` value in file `.postcssrc.js`.
 
 - Use amfe-flexible?
 
