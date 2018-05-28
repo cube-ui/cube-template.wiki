@@ -19,6 +19,10 @@
 
   rem 布局，使用后编译的情况下可用；使用 [postcss-px2rem](https://github.com/songsiqi/px2rem-postcss) 插件完成 px 到 rem 的转换，如果要修改基准值，修改 `.postcssrc.js` 文件中的 "remUnit" 的值即可。
 
+- Use vw layout?
+
+  vw 布局，使用后编译的情况下且不是 rem 布局的情况下可用；使用 [postcss-px-to-viewport](https://github.com/evrone/postcss-px-to-viewport) 插件完成 px 到 vw 的转换。
+
 - Use amfe-flexible?
 
   当使用 rem 布局的时候，可以选择使用 [lib-flexible 2.x](https://github.com/amfe/lib-flexible) 来动态计算更新 rem 的值；当然也可以使用你自定义的 rem 计算方式，但是一定不能动态去需改 viewport，viewport width 只支持为 device-width 的情况
@@ -41,6 +45,10 @@ All cube-template special options.
 - Use rem layout?
 
   Use rem to layout Page, if you want to change the basic rem unit value, then just modify the `remUnit` value in file `.postcssrc.js`.
+
+- Use vw layout?
+
+  Use vw to layout Page, this use [postcss-px-to-viewport](https://github.com/evrone/postcss-px-to-viewport) plugin to process px to vw.
 
 - Use amfe-flexible?
 
