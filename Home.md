@@ -27,6 +27,8 @@
 
   当使用 rem 布局的时候，可以选择使用 [lib-flexible 2.x](https://github.com/amfe/lib-flexible) 来动态计算更新 rem 的值；当然也可以使用你自定义的 rem 计算方式，但是一定不能动态去需改 viewport，viewport width 只支持为 device-width 的情况
 
+> **使用rem/vw布局时**: 如果你的 remUnit 不能设置为 37.5，或者 viewportWidth 不是 375，可以使用 [postcss-design-convert](https://www.npmjs.com/package/postcss-design-convert) 插件完成相应转换。
+
 All cube-template special options.
 
 - Use post-compile?
